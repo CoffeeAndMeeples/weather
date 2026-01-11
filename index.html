@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <title>Weather</title>
+</head>
+<body>
+    
+    <div class="container">
+        <div class="left-div">
+            <!--form to search for city
+            button to toggle between F and C-->
+            <form action="search" id="search-form">
+                <label for="search-bar">City</label>
+                <input type="search" id="search-bar" name="search-bar" placeholder="Enter location">
+                <button type="submit" id="search-btn">Get Weather Conditions</button>
+                
+            </form>
+            <form action="format" id="format-form">
+                <fieldset>
+                    <legend> Celcius or Fahrenheit</legend>
+                    <div class="radio-container">
+                    <div>
+                        <input type="radio" id="celcius" name="format" value="celcius">
+                        <label for="celcius">Celcius</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="fahrenheit" name="format" value="fahrenheit" checked>
+                        <label for="fahrenheit">Fahrenheit</label>
+                    </div>
+                    </div >   
+                </fieldset>
+            </form>
+        </div>
+        <div class="right-div">
+                <div class="temp"></div>
+                <div class="conditions"></div>
+                <div class="location"></div>
+        </div>
+    </div>
+</body>
+</html>

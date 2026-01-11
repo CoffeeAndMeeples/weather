@@ -1,0 +1,74 @@
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+    background-image: url(media/sunny.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    
+}
+
+.container > div {
+    margin: 24px;
+    height: auto;
+    border-radius: 16px;
+    background-color: hsla(185, 54%, 64%, 0.5);
+    padding: 8px;
+    
+}
+
+.left-div {
+    flex: 1;
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    
+}
+.left-div * {
+    margin-bottom: 8px;
+}
+.radio-container {
+    display: flex;
+    justify-content: space-around;
+}
+#search-bar {
+    width: 80%;
+}
+
+.right-div {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.temp {
+
+    height: 25vw;
+    width: 25vw;
+    font-size:15vh;
+    border-radius: 16px;
+    background-color: hsla(185, 54%, 64%, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: auto;
+
+}
+
+.conditions {
+    font-size: larger;
+}
+.locations {
+
+    font-size: smaller;
+    justify-content: start;
+}
+
